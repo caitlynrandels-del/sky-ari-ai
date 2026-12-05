@@ -67,3 +67,8 @@ This makes it useful for teams that care about:
 ## Elevator Pitch
 
 Sky (Ari AI) is an AI cognition blueprint designed to produce coherent, value-aligned behavior by combining reasoning, salience, memory, and moral constraints into one intentional architecture.
+
+## Copyright / License
+Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
+
+Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
